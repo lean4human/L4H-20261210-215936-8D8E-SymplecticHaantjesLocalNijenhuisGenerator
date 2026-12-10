@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-215936-8D8E-SymplecticHaantjesLocalNijenhuisGenerator",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $(M^{2n},\\omega)$ be a smooth symplectic manifold and let $K$ be a smooth Haantjes operator on $M$. Assume that $K$ is compatible with $\\omega$ in the sense of (50) and that $\\mathrm{Id},K,\\ldots,K^{n-1}$ are linearly independent in $\\operatorname{End}(T_pM)$ at almost every point $p$.\n\nIs it true that, in a neighborhood $U$ of almost every point, there is a smooth Nijenhuis operator $L$ compatible with $\\omega|_U$ such that $K|_U$ is a polynomial in $L$ with smooth, position-dependent coefficients? The polynomial means that there are a finite $d$ and smooth functions $a_0,\\ldots,a_d$ on $U$ with\n$$K|_U=\\sum_{j=0}^{d}a_jL^j.$$\n\nBoth occurrences of “almost every point” use the local generic sense of Section 7. Each property is required on an open dense subset of $M$.",
+          "title": "Local Nijenhuis polynomial representations of symplectic Haantjes operators",
+          "value": "The question asks whether a symplectic-compatible Haantjes operator whose first n powers are generically linearly independent is locally a polynomial in a symplectic-compatible Nijenhuis operator at generic points, including the non-semisimple case."
+        },
+        "zh": {
+          "statement": "设 $(M^{2n},\\omega)$ 是光滑辛流形，$K$ 是 $M$ 上的光滑 Haantjes 算子。假设 $K$ 与 $\\omega$ 按照式（50）相容，且在几乎每个点 $p$，$\\mathrm{Id},K,\\ldots,K^{n-1}$ 在 $\\operatorname{End}(T_pM)$ 中线性无关。\n\n是否成立如下结论？几乎每个点都有一个邻域 $U$，其上存在与 $\\omega|_U$ 相容的光滑 Nijenhuis 算子 $L$，使得 $K|_U$ 是 $L$ 的多项式，系数可以随位置光滑变化。即存在有限的 $d$ 和 $U$ 上的光滑函数 $a_0,\\ldots,a_d$，满足\n$$K|_U=\\sum_{j=0}^{d}a_jL^j.$$\n\n两处“几乎每个点”均按第 7 节的局部一般点用法理解。每个性质均要求在 $M$ 的一个稠密开子集上成立。",
+          "title": "辛 Haantjes 算子的局部 Nijenhuis 多项式表示",
+          "value": "本题问的是，与辛形式相容且前 n 个幂在一般点线性无关的 Haantjes 算子，是否在一般点附近可表示为同样相容的 Nijenhuis 算子的多项式，范围包括非半单情形。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alexey V. Bolsinov",
+          "Andrey Yu. Konyaev",
+          "Vladimir S. Matveev"
+        ],
+        "locator": "arXiv:2611.39065v1, Section 7, Problem 45, PDF p. 49, with equations (49)–(50) on pp. 48–49",
+        "path": "README.md",
+        "prior_credit": "Tempesta and Tondo, Haantjes algebras of classical integrable systems, Propositions 37–38, establish the semisimple case as cited by Bolsinov, Konyaev, and Matveev. The general question is open in the source.",
+        "revision": "5abd95b306cd3c0de40912af1db9915cc096a83e",
+        "sha256": "5f5268a40358b39d9e15566b3748cf00566509922455045a84ce293cff1a88ca"
+      },
+      "state": "preparing",
+      "target_digest": "bd10db65f83fa9cda577955ab10c991e6f79019623afbb4c03d257244225324a"
+    }
+  }
 }
