@@ -24,6 +24,30 @@
           "value": "本题问的是，与辛形式相容且前 n 个幂在一般点线性无关的 Haantjes 算子，是否在一般点附近可表示为同样相容的 Nijenhuis 算子的多项式，范围包括非半单情形。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty domain makes the inclusion conditions vacuous. In dimension zero the tangent space is zero and any nonempty open neighborhood has the trivial local representation. Open connected components handle the source's connectedness convention.",
+        "correspondence": {
+          "conclusion": "On a dense open set, a neighborhood of each point admits a smooth compatible Nijenhuis field and a polynomial of finite degree with smooth scalar coefficients that represents the given field throughout that neighborhood.",
+          "correspondence": "Darboux charts preserve the symplectic pairing, conjugation preserves compositions and independence, and torsion is tensorial. Existence of a witness is local, and density can be checked on the chart cover.",
+          "definitions": "The source's symplectic form becomes the standard Darboux form. Definition 2.1 and equations 49 and 50 supply the Nijenhuis torsion, Haantjes torsion and compatibility conditions.",
+          "hypotheses": "The given smooth Haantjes field satisfies the compatibility condition on its domain, and the family of powers from the identity up to degree one less than half the manifold dimension is pointwise independent on a dense open set.",
+          "reviewer": "site-review-4CAUFvoeXmSoDCGBiYmEZfau51khcsaLjJwarbedB44",
+          "scope": "The target is the affirmative proposition of Problem 45, with the full spectral scope in the question. Problem 46 in the same paper is separately posed with additional independent conservation laws.",
+          "source_statement": "Problem 45 in Section 7 of arXiv:2611.39065v1 asks the stated universal local representation question. The quantifier near almost every point uses the generic sense explained by the immediately preceding discussion."
+        },
+        "dependencies": "The correspondence uses Darboux's theorem, tensoriality of the two torsions, openness of independence for a continuous finite family, and the local nature of smoothness and relative density.",
+        "domains": "The original domain is a smooth real symplectic manifold of even dimension. The target quantifies arbitrary open domains in standard real symplectic coordinate spaces and all smooth real endomorphism fields on them.",
+        "evidence": {
+          "audit_sha256": "f166311c51e342b6735e70b25f99fe22f58ab32410b816eb71453aa5d8a817fa",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f620b398c06be8c6912a5c361b16925164d8eca7937a4e736ebef7d684c2a9e5"
+        },
+        "nonvacuity": "In positive dimension paired scalar blocks with distinct real scalars yield compatible constant fields with independent powers. For any given nonempty domain a dense local existence set must meet every nonempty open subset.",
+        "preparer": "site-publication-5abd95b306cd3c0de40912af1db9915cc096a83e",
+        "reviewer": "site-review-4CAUFvoeXmSoDCGBiYmEZfau51khcsaLjJwarbedB44",
+        "source_sha256": "5f5268a40358b39d9e15566b3748cf00566509922455045a84ce293cff1a88ca",
+        "target_digest": "bd10db65f83fa9cda577955ab10c991e6f79019623afbb4c03d257244225324a"
+      },
       "source": {
         "authors": [
           "Alexey V. Bolsinov",
@@ -36,7 +60,7 @@
         "revision": "5abd95b306cd3c0de40912af1db9915cc096a83e",
         "sha256": "5f5268a40358b39d9e15566b3748cf00566509922455045a84ce293cff1a88ca"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "bd10db65f83fa9cda577955ab10c991e6f79019623afbb4c03d257244225324a"
     }
   }

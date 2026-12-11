@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "In dimension zero the tangent space is zero and the zero two-form is nondegenerate on it. An empty chart domain satisfies both density inclusions vacuously.",
+      "clause": "symplectic-domain",
+      "conclusion": "A local generator found in a Darboux chart transports to a generator on the manifold by conjugating the operator with the tangent map and transporting the coefficient functions.",
+      "definitions": "Coordinates is the product of two real n-dimensional spaces. Its displayed alternating bilinear form is the value of the standard Darboux two-form on a pair of tangent vectors.",
+      "dependencies": "Darboux's theorem supplies charts equipped with the standard form. Local existence and relative density can both be checked on an open cover of the manifold.",
+      "hypotheses": "The source gives a smooth symplectic manifold. The coordinate form has constant coefficients, hence is closed, and the two coordinate factors pair nondegenerately.",
+      "nonvacuity": "Every open standard symplectic chart is itself a local symplectic model. For positive n the standard form pairs each coordinate basis vector with its counterpart.",
+      "quantifiers": "The natural number n varies universally. Each open coordinate domain is subsequently quantified with every smooth candidate operator on that domain.",
+      "scope_and_credit": "The symplectic ambient space comes from Problem 45 by Bolsinov, Konyaev, and Matveev. Darboux coordinates give its local expression.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The hypotheses also apply at points where the powers cease to be independent. The rank premise and the local existence conclusion each have their own density condition.",
+      "clause": "haantjes-field",
+      "conclusion": "These global hypotheses on the chosen domain lead, with the generic rank premise, to the local representation asserted on the dense set in the final implication.",
+      "definitions": "An operator field takes values in real-linear endomorphisms of the tangent coordinates. Finite dimension identifies these with continuous real-linear endomorphisms.",
+      "dependencies": "The Haantjes condition uses the coordinate expression of equation 49. Smoothness of every finite order gives the smooth category used by the source.",
+      "hypotheses": "The field is smooth at every finite differentiability order on the open domain, compatible there in the sense of equation 50, and has vanishing Haantjes torsion there.",
+      "nonvacuity": "Constant fields with distinct scalar blocks on the coordinate pairs satisfy smoothness, compatibility and vanishing torsion, and their first n powers are independent by polynomial evaluation.",
+      "quantifiers": "For each n the target universally quantifies the open coordinate domain and the candidate field, and tests the Haantjes torsion on every point and pair of tangent vectors there.",
+      "scope_and_credit": "Section 7 uses vanishing classical Haantjes torsion throughout its formulation of Problem 45. The same paper discusses Magri's definition separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a constant operator field the derivative terms vanish. For the zero tangent space the coordinate torsion likewise vanishes on the only pair of vectors.",
+      "clause": "nijenhuis-torsion",
+      "conclusion": "For constant vector fields the first Lie bracket vanishes. Expanding the other three brackets in Definition 2.1 gives all four derivative terms with the signs in the target.",
+      "definitions": "Writing D for the derivative of A, the coordinate expression is D applied along Av to w minus D along Aw to v, minus A applied to D along v acting on w, plus A applied to D along w acting on v.",
+      "dependencies": "Use the coordinate identity expressing the Lie bracket as the derivative of the second field along the first minus the derivative of the first along the second.",
+      "hypotheses": "On the open set under consideration the operator field is smooth. The derivative at an interior point is determined by its restriction near that point.",
+      "nonvacuity": "The displayed expression retains all derivatives for variable fields. Smoothness supplies those derivatives, and their alternating combination is the torsion that must be tested.",
+      "quantifiers": "The construction is evaluated at a point with arbitrary tangent arguments. Tensoriality allows those arguments to be extended as constant vector fields in the chart.",
+      "scope_and_credit": "Definition 2.1 of the cited paper provides the Nijenhuis torsion convention. This same torsion enters the Haantjes formula and the condition on the local generator.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Where the Nijenhuis tensor vanishes, all four terms of the Haantjes tensor also vanish. The frozen premise tests the Haantjes condition for arbitrary smooth candidate fields.",
+      "clause": "haantjes-torsion",
+      "conclusion": "These four terms give equation 49, whose vanishing for all tangent pairs supplies the Haantjes condition on the given field.",
+      "definitions": "The first term applies the operator twice to the Nijenhuis value. The second transforms both arguments, and the two subtracted terms transform one argument and apply the operator to the value.",
+      "dependencies": "The construction uses the Nijenhuis tensor at the same point and composes the pointwise operator with its outputs exactly as equation 49 prescribes.",
+      "hypotheses": "A smooth tangent-bundle endomorphism has well-defined Nijenhuis torsion, which the classical Haantjes tensor uses pointwise at the chart arguments.",
+      "nonvacuity": "The coordinate formula still applies when the field has repeated eigenvalues or changes algebraic type, so the torsion condition applies across the full domain.",
+      "quantifiers": "For each point and each pair of tangent vectors the Haantjes tensor is calculated using the same point for the field and the Nijenhuis tensor.",
+      "scope_and_credit": "The source uses the classical level-two Haantjes tensor of equation 49 in Problem 45, with its definition laid out in Section 7.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In the zero tangent space the lone pair satisfies the equality. In positive dimensions the equality remains required at points with degenerate spectrum.",
+      "clause": "symplectic-compatibility",
+      "conclusion": "Both fields satisfy exactly equation 50 where required. The Darboux form in the target represents that same form in the chosen coordinates.",
+      "definitions": "The bilinear equality means self-adjointness with respect to the given symplectic form. The same operator moves between the two arguments with the equality as written.",
+      "dependencies": "Darboux pullback preserves the bilinear pairing, and conjugation by the tangent coordinate map preserves the displayed compatibility equality.",
+      "hypotheses": "The given field is tested on the whole chart domain. The local witness is tested on its own open neighborhood with the same symplectic form restricted there.",
+      "nonvacuity": "A scalar multiple of the identity satisfies this equality by bilinearity. In a positive-dimensional symplectic plane, an operator acting with unequal scalars on the two paired axes fails it.",
+      "quantifiers": "The equality is required for every point of the operator's stated open domain and every pair of tangent vectors at that point.",
+      "scope_and_credit": "The relation comes from equation 50 of the original paper and is the explicit compatibility condition used in both parts of Problem 45.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For n equal to one the family consists of the identity on the two-dimensional tangent space. For n equal to zero the indexing family is empty and independent.",
+      "clause": "independent-powers",
+      "conclusion": "The predicate detects exactly the rank premise on the required family of powers and supplies the hypothesis of the generic local representation implication.",
+      "definitions": "Each power uses composition of the pointwise tangent endomorphism. Its zeroth power is the identity endomorphism, including when the tangent space is zero.",
+      "dependencies": "Conjugation of tangent endomorphisms is a real-linear isomorphism preserving powers and the identity, so linear independence is invariant under the chart change.",
+      "hypotheses": "The domain is open and the field smooth, so the power family varies continuously. The target separately states the relative density of the points where it is independent.",
+      "nonvacuity": "For n positive, choose n distinct real scalar blocks on the coordinate pairs. A polynomial of degree below n vanishing on those scalars has all coefficients zero.",
+      "quantifiers": "At each point where the rank condition holds, the finite family indexed by the integers from zero through n minus one is linearly independent over the real numbers.",
+      "scope_and_credit": "The family length n is the one specified for the two-n-dimensional manifold in Problem 45. The original question includes non-semisimple operators.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The neighborhood may be shrunk around the point. All the local properties and the polynomial representation restrict to the smaller open set.",
+      "clause": "local-generator",
+      "conclusion": "At each point with a witness there is one field on the whole neighborhood, together with the polynomial representation specified by the next clause.",
+      "definitions": "A Nijenhuis witness is a smooth field whose Nijenhuis torsion vanishes for every tangent pair at every point of the neighborhood.",
+      "dependencies": "A local field on an open coordinate set extends as a function with arbitrary outside values. Smoothness and the derivative at each interior point depend only on the open restriction.",
+      "hypotheses": "The local field is smooth to every finite order and satisfies equation 50 with the ambient symplectic pairing restricted to the witness neighborhood.",
+      "nonvacuity": "The zero field witnesses the local generator conditions for the zero field in dimension zero. The point inclusion prevents an empty neighborhood from witnessing existence for a point.",
+      "quantifiers": "For each point in the local existence set the target chooses an open neighborhood containing that point and inside the ambient domain, and then chooses a field on that neighborhood.",
+      "scope_and_credit": "Problem 45 asks for local witnesses with smooth position-dependent polynomial coefficients. The same authors explicitly pose a version with extra conservation laws as Problem 46.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The bound may be zero, expressing scalar multiples of the identity. A vanishing leading coefficient is permitted and still represents a polynomial of finite degree.",
+      "clause": "smooth-polynomial",
+      "conclusion": "The given field is the polynomial in the local Nijenhuis field, pointwise as an endomorphism, with a uniform finite degree bound on that neighborhood.",
+      "definitions": "The finite sum runs from exponent zero through the chosen bound, multiplying each endomorphism power by the value of its corresponding scalar function.",
+      "dependencies": "Pointwise composition supplies endomorphism powers, and real scalar multiplication and finite addition produce the required endomorphism. These operations commute with chart conjugation.",
+      "hypotheses": "Every coefficient is smooth on the same open neighborhood as the witness field. Each summand evaluates the function and the field at the same point.",
+      "nonvacuity": "The coefficient functions and one degree bound are chosen before the pointwise equality is tested, so a pointwise change of degree without a common neighborhood is insufficient.",
+      "quantifiers": "After a neighborhood and field are chosen, one finite bound and one family of real coefficient functions work for every point of that neighborhood.",
+      "scope_and_credit": "The direction of representation is the one stated by the authors in Problem 45. Earlier work cited in the paper gives an analogous representation in a different setting.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The open domain may have multiple open connected components, on each of which the relative density conditions restrict. An empty open domain gives true closure inclusions.",
+      "clause": "generic-points",
+      "conclusion": "Each neighborhood witnessing existence at one point witnesses existence at all its points. The set of witness points is open, and the final inclusion makes it dense in the ambient domain.",
+      "definitions": "Inside the open ambient domain, inclusion in the closure of a subset of that domain is relative density. Each of the two subsets is itself open.",
+      "dependencies": "Open restriction preserves relative density. If a local property holds densely on every chart of an open cover, its locus intersects every open set that meets the manifold.",
+      "hypotheses": "Continuity of the finite endomorphism family makes linear independence open, as can be seen by a nonvanishing rank minor at a point of independence.",
+      "nonvacuity": "For a nonempty open domain a dense witness set meets every nonempty relatively open set. The existence conclusion also makes every witness point interior to that set.",
+      "quantifiers": "The first relative density is a premise concerning the points of independent powers. The second density is the conclusion concerning the points admitting local witnesses.",
+      "scope_and_credit": "This is the local generic reading of Section 7, which passes from algebraically generic points to almost every point and then asks for the symplectic extension.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f620b398c06be8c6912a5c361b16925164d8eca7937a4e736ebef7d684c2a9e5",
+  "repository": "lean4human/L4H-20261210-215936-8D8E-SymplecticHaantjesLocalNijenhuisGenerator",
+  "reviewer_operation": "site-review-4CAUFvoeXmSoDCGBiYmEZfau51khcsaLjJwarbedB44",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript preserves the ambient smooth symplectic manifold, the whole-domain Haantjes and compatibility conditions on the input, and generic independence of the first n powers starting at the identity. It preserves the center point and its open neighborhood, a smooth compatible Nijenhuis operator on that neighborhood, and the finite polynomial with smooth coefficients holding throughout that neighborhood. The same generic reading applies to both occurrences by Section 7. Fixed source Definition 2.1 and equations 49 and 50 account for the auxiliary definitions. The original authors' independent Problem 46 adds independent conservation laws and equation 51. The affirmative result credited to Tempesta and Tondo in the source applies to the stated case of n distinct eigenvalues.",
+  "source_digest": "5f5268a40358b39d9e15566b3748cf00566509922455045a84ce293cff1a88ca",
+  "target_id": "proposition"
+}
